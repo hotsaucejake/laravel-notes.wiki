@@ -23,3 +23,22 @@ Route::get('/', function () {
 });
 ````
 
+### Example loadout
+
+> routes/web.php
+
+````php
+Route::get('/tasks', function () {
+   $tasks = DB::table('tasks')->latest()->get();
+
+   return view('tasks.index', compact('tasks'));
+});
+
+Route::get('/tasks/{task}', function ($id) {
+   $task = DB::table('tasks')->find($id);
+
+   return view('tasks.show', compact('task'));
+});
+````
+You will then need to create the subsequent views to display output.
+````resources/views/tasks/index.blade.php```` and ````resources/views/tasks/show.blade.php````
