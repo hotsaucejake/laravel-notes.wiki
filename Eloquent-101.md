@@ -27,3 +27,5 @@ class Task extends Model
 
 }
 ````
+
+In the ````routes/web.php```` file you can return ````Task::incomplete()->get();```` to return all incomplete tasks.
