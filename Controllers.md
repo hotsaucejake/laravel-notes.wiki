@@ -25,9 +25,9 @@ Route::get('/tasks/{task}', function ($id) {
 ### New routes/web.php
 
 ````php
-Route::get('/tasks', 'TaskController@index');
+Route::get('/tasks', 'TasksController@index');
 
-Route::get('tasks/{task}', 'TaskController@show');
+Route::get('tasks/{task}', 'TasksController@show');
 ````
 
 ### TasksController.php
