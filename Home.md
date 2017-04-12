@@ -1,4 +1,4 @@
 # Table of Contents
 
-* [Initialization](/Initialization)
-* [Query Builder]()
+* [Initialization](/hotsaucejake/laravel-notes/wiki/Initialization)
+* [Query Builder](/hotsaucejake/laravel-notes/wiki/Query-Builder)
