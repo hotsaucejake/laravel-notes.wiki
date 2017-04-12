@@ -1,4 +1,4 @@
 # Table of Contents
 
-* [Initialization]()
+* [Initialization](/Initialization)
 * [Query Builder]()
