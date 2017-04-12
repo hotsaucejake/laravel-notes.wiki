@@ -1,0 +1,1 @@
+[Eloquent](https://laravel.com/docs/5.4/eloquent) is Laravel's Active Record implementation, which allows each of your models to be associated with a companion database table.
