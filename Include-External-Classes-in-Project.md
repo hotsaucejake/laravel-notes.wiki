@@ -1,0 +1,1 @@
+http://laraveldaily.com/how-to-use-external-classes-and-php-files-in-laravel-controller/
